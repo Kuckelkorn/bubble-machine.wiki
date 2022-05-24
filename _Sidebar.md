@@ -1,6 +1,6 @@
-[:star2: The Project](project.md)
+[:star2: The Project](Project.md)
 
-- [Debriefing](debriefing.md)
+- [Debriefing](Debriefing.md)
 - [Concept](concept.md)
 - [Prototyping](prototypes.md)
 
@@ -15,13 +15,13 @@
 
 - [First feedback](first-feedback.md)
 
-[:hourglass_flowing_sand: Logbook](logbook.md)
+[:hourglass_flowing_sand: Logbook](Logbook.md)
 
-- [Week 1](week-1.md)
-- [Week 2](week-1.md)
-- [Week 3](week-1.md)
-- [Week 4](week-1.md)
-- [Week 5](week-1.md)
+- [Week 1](Week-1.md)
+- [Week 2](Week-2.md)
+- [Week 3](Week-3.md)
+- [Week 4](Week-4.md)
+- [Week 5](Week-5.md)
 
 [:school_satchel: Reflection](reflection.md)
 
