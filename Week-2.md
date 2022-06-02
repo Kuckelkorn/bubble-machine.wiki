@@ -30,7 +30,7 @@ Nora
 >
 
 Remco
-> I started this week with remembering the little knowledge of D3 I still had left. I was able to plot all the nodes on a plane. After that I was going to focus on making the links between nodes. On Tuesday I moved my sandbox code to the project and made some changes to the code, I also started watching some tutorials on D3 links, with no prevail. Because I couldn't figure out how to make links between nodes I decided to shift the focus on restructuring the code for the rest of the day.  
+> I started this week with remembering the little knowledge of D3 I still had left. I was able to plot all the nodes on a plane. After that I was going to focus on making the links between nodes. On Tuesday I moved my sandbox code to the project and made some changes to the code, I also started watching some tutorials on D3 links, with no prevail. Because I couldn't figure out how to make links between nodes I decided to shift the focus on restructuring the code for the rest of the day. Wednesday I had a code review and further worked on the network graph still wasn't able to create links between nodes. On thursday I left the links alone for a minute and made some progress on the autoplay function. There are some limitations regarding the API, for now it is hard for me to tell if there are too many API call's or there is a different issue but it stops at around 25 steps for the first run, then takes 5 steps on the second run and it scales further down. For the next day, the goal is to solve this problem and add the possibility of adding a pause option.  
 >
 >
 
