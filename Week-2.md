@@ -13,6 +13,9 @@ The UX students showed their first prototypes. They showed three designs and tol
 - Onboarding to introduce the topic
 - Show a line graph of different relationships
 
+### Meeting with the product owner (Marcio)
+On Thursday we met with Marcio, he built the algorithm and the API. Joeri had a question about the use of websockets. He explained that they work in a different way than we are used to. He uses a websocket server that you can make calls to, to update the data you get on the first API call. This is better than making a new API request every time you want an update on the data. With this websocket server you can listen to events and get them as changes happen. We also had a question regarding taking steps back in the simulation. At this point you can take a step forward and see the progression of the simulation. To make it more clear for users  we wanted to take steps back. He told us that is not possible to add to the API in the time we have. Lastly we want to make an API call to the parameters to be able to change the simulation, he told us he is working on that and 
+
 [Last week](week-1.md)
 
 [Next week](week-3.md)
