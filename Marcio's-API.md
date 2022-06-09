@@ -26,4 +26,4 @@ Because of some errors, we need to specify the mode to CORS for a `GET` request.
 
 ## Next phase
 
-The end goal is to have some parameters which would influence his model. However these functions haven't been implemented in the API yet. 
+The end goal is to have some parameters which would influence his model. However, these functions haven't been implemented in the API yet. 
