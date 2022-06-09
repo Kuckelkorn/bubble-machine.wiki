@@ -1,8 +1,8 @@
 Detailed description of what work was done in this week
 
-[Last week](week-3.md)
+[Last week](week-3)
 
-[Next week](week-5.md)
+[Next week](week-5)
 
 Joeri
 > x

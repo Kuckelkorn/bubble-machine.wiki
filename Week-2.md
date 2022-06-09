@@ -13,9 +13,9 @@ The UX students showed their first prototypes. They showed three designs and tol
 - Onboarding to introduce the topic
 - Show a line graph of different relationships
 
-[Last week](week-1.md)
+[Last week](week-1)
 
-[Next week](week-3.md)
+[Next week](week-3)
 
 Joeri
 > Start on incorporating websockets 
