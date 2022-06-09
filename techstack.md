@@ -1,4 +1,7 @@
 # Used tech
 
-- [ES6](javascript)
-- [D3js](D3)
+- [NodeJS]()
+- [Vanilla JS]()
+- [D3-Library]()
+- [EJS]()
+- [Marcio's API]()

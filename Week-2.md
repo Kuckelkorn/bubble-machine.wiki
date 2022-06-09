@@ -15,6 +15,16 @@ The UX students showed their first prototypes. They showed three designs and tol
 
 [Last week](week-1)
 
+### Meeting with the product owner (Marcio)
+On Thursday we met with Marcio, he built the algorithm and the API. Joeri had a question about the use of websockets. He explained that they work in a different way than we are used to. He uses a websocket server that you can make calls to, to update the data you get on the first API call. This is better than making a new API request every time you want an update on the data. With this websocket server you can listen to events and get them as changes happen. We also had a question regarding taking steps back in the simulation. At this point you can take a step forward and see the progression of the simulation. To make it more clear for users  we wanted to take steps back. He told us that is not possible to add to the API in the time we have. Lastly we want to make an API call to the parameters to be able to change the simulation, he told us he is working on that and he will send us a message when it's ready to use.
+
+### Standup with Justus
+On Friday we briefly talked to Justus about the state of the project. Earlier this week we moved all of our to-do's into issues and on the projectboard. We labeled them by Must have, Should have, Could have and Would have and to what part of the tech stack it belongs. We had a question about moving back in the simulation and Nora explained that she tried to add the X and Y axis of every person, link and document to local storage for every step. That would mean you can only go one step back so that would not help us. Justus explained that a service worker might be really useful for this. Using this you would save a "state" of the simulation by adding it to the cache and opening the cache when the user wants to go back. For now we've parked this but we want to look at it at a later time. we discussed using d3 in our project and how it was going. Justus shared an article on rendering large amounts of data without it turning into one hairball of unusable points. Lastly he explained d3's 'general update pattern' and how we might use it in our project using a websocket server so we can continuously update the simulation.
+
+Articles and recources on d3 and sessions
+
+[Last week](week-1)
+
 [Next week](week-3)
 
 Joeri
