@@ -1,7 +1,7 @@
 # Used tech
 
-- [NodeJS]()
-- [Vanilla JS]()
-- [D3-Library]()
-- [EJS]()
-- [Marcio's API]()
+- [NodeJS](node)
+- [Vanilla JS](javascript)
+- [D3-Library](D3)
+- [EJS](ejs)
+- [Marcio's API](api)
