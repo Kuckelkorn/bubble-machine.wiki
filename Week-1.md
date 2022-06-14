@@ -5,9 +5,9 @@ On Wednesday, we had a meeting/brainstorm with students from the minor UX design
 [Next week](week-2)
 
 Joeri
-> Start building the UI, make the collapsable menu and start on the zoom function.
->
->
+> During the first week i took the time to explore. I did this by testing the different kind of API calls.
+> With the API build by Marcio Fuckner i've made a dashboard where you could see all your active _filter-bubble-sessions_, make a new session for a filter bubble simulation, or delete a session. Later on Tim accomplished to visualize the data given back from the API. I implemented this data visualization and made it possible with the API to update the current step of a specific simulation or reset a session.
+> It is not sure that we will use this dashboard in our project but it was very helpful to me because now i understand the API a lot better.
 >
 
 Nora
