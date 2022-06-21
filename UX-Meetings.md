@@ -1,4 +1,4 @@
-# ⚙️ Meetings With UX Design Students
+# 👨🏻‍💻 Meetings With UX Design Students
 
 ## Week 1
 
