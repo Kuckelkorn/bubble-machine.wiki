@@ -16,7 +16,7 @@
 
 ## Version 3.1
 
-<img width="1440" alt="Schermafbeelding 2022-06-21 om 17 17 26" src="https://user-images.githubusercontent.com/49679168/174836156-c63229fb-9721-428e-b8ac-2f76329add81.png">
+<img width="1440" alt="Schermafbeelding 2022-06-21 om 17 28 48" src="https://user-images.githubusercontent.com/49679168/174838736-320c9843-cf34-4aa7-8c25-5adc23246015.png">
 
 ## Version 4.1
 
