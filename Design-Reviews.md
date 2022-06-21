@@ -45,7 +45,14 @@ See if you can visualize a filter-bubble as an actual bubble when it arises.
 
 ### Joeri
 
-Design Review => Vasilis
+This week i had a design review with _Vasilis_
+
+The slide-out menu is not a pleasant UX experience, then there is little content in the expandable harmonica, so why would you let it expand if there is little content?
+
+It might be a good idea to cluster the different parameters by species. Get inspiration from tooling programs such as Adobe.
+
+For the data visualization I would recommend that you look into the Data Visualization books. you can find this on the 3rd floor of the TTH or you can ask _Jan Jaap_ or _Maaike_.
+
 
 ### Nora
 
