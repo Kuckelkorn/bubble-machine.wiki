@@ -1,22 +1,10 @@
 # 🖌 Design Reviews
 
-## Week 1
-
-### Joeri
-
-Design Review => Koop
-
-### Nora
-
-### Remco
-
-### Tim
-
 ## Week 2
 
 ### Joeri
 
-In the second week i had a design review with _Sanne_.
+In the second week I had a design review with _Sanne_.
 
 Hiding content is a good idea but show the content that is important. Think of the buttons for:
 - _play/pause_
@@ -45,7 +33,7 @@ See if you can visualize a filter-bubble as an actual bubble when it arises.
 
 ### Joeri
 
-This week i had a design review with _Vasilis_
+This week I had a design review with _Vasilis_
 
 The slide-out menu is not a pleasant UX experience, then there is little content in the expandable harmonica, so why would you let it expand if there is little content?
 
@@ -63,6 +51,8 @@ For the data visualization I would recommend that you look into the Data Visuali
 ## Week 4
 
 ### Joeri
+
+I've missed the third Design review because of a wedding. I made an agreement with Justus about this issue.
 
 ### Nora
 
