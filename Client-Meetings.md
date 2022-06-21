@@ -1,4 +1,4 @@
-# Meetings with Yuri and Marcio
+# 👨🏻‍💻 Meetings with Yuri and Marcio
 
 ## Week 1
 
