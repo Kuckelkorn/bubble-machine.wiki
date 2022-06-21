@@ -9,8 +9,6 @@
 - [Tech stack](https://github.com/Kuckelkorn/bubble-machine/wiki/techstack)
 - [Code agreements](https://github.com/Kuckelkorn/bubble-machine/wiki/agreements)
 
-[:mag: Testing](https://github.com/Kuckelkorn/bubble-machine/wiki/testing)
-
 [:hammer: Feedback](https://github.com/Kuckelkorn/bubble-machine/wiki/feedback)
 - [Code Reviews](https://github.com/Kuckelkorn/bubble-machine/wiki/Code-Reviews)
 - [Design Reviews](https://github.com/Kuckelkorn/bubble-machine/wiki/Design-Reviews)
