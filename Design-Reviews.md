@@ -16,9 +16,7 @@ Design Review => Koop
 
 ### Joeri
 
-Sanne
-
-Justus
+Design Review => Sanne
 
 ### Nora
 
@@ -30,7 +28,7 @@ Justus
 
 ### Joeri
 
-Vasilis
+Design Review => Vasilis
 
 ### Nora
 
