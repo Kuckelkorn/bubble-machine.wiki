@@ -16,6 +16,8 @@ Design Review => Koop
 
 ### Joeri
 
+In the second week i had a design review with _Sanne_.
+
 Hiding content is a good idea but show the content that is important. Think of the buttons for:
 - _play/pause_
 - _next step_
