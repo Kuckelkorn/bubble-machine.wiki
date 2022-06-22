@@ -47,7 +47,7 @@ Remco
 >
 
 Tim
-> Make the zoom function serverside
+> This week I started experimenting with three different layers above each other spoken of in the given article about social bubbles. I have made a prototype with the 3 different layers and given all bubbles a blend mode to give the effect of creating a social bubble. I made the zoom function on serverside.
 >
 >
 >
