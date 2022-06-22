@@ -11,9 +11,8 @@ Make agreements with your teammates on how to write code to maintain consistency
 
 Make a GitHub Project board using the MoSCoW method. It will help you to oversee the tasks that are most important to do.
 
-### Nora
 
-### Remco
+### Remco and Nora
 
 The first code review I had was together with _Robert_. During the review, he gave the following feedback. Because we are a team consisting of  4 people, it is necessary to come up with a clear view of who is going to do what, what are each one's responsibilities. We already discussed some of it last week, however because we were still early in the experimentation phase it wasn't clear who was doing what. After that we looked at some of my written code, _Robert_ didn't have much to say about that. 
 
