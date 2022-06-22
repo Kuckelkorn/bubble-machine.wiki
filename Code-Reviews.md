@@ -79,3 +79,4 @@ _Tim_ did write the file, so I let him fix the issues.
 During the review with _Joost_, we looked at other people's code and the importance of having clear, documented code agreements. So when we had a look at my code there were some performance issues because out of simplicity I wrote some elaborate code which I could've written way easier, so I had to fix that. He liked that we were working with modules. Later on that day, _Joeri_ also had a code review with _Joost_ where he looked more closely at our code. 
 
 ### Tim
+This week I had a design review with Robert. The feedback that I have gotten is that I still do not understand what the project is so I have to fix that. I asked about the SVG not working offline and he gave me the advice to add css inline when downloading.
