@@ -26,4 +26,25 @@ Because of some errors, we need to specify the mode to CORS for a `GET` request.
 
 ## Next phase
 
-The end goal is to have some parameters which would influence his model. However, these functions haven't been implemented in the API yet. 
+In the final week, Marcio updated his API, which can take parameters when creating a simulation. So when creating a session, you send the parameters with it, in an object form.
+
+Below is an example of an example session creation
+
+```javascript
+{
+  "name": "session_1",
+  "number_of_agents": "102",
+  "num_friends": "20",
+  "num_steps_per_day": "1",
+  "num_items_per_day": "20",
+  "max_num_item_links": "20",
+  "num_exposed_items_person_day": "20",
+  "latitude_acceptance": "0.3",
+  "sharpness": "13",
+  "probability_post_social_net": "0.3",
+  "user_behaviour": "RS_Social_Network",
+  "rs_alg": "2",
+  "rs_challenge": "False",
+  "network": "predefined"
+}
+```
