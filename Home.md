@@ -15,7 +15,11 @@ Here you can find the full overview of our entire project
 
 [:hammer: Feedback](https://github.com/Kuckelkorn/bubble-machine/wiki/feedback)
 
-- [First feedback](https://github.com/Kuckelkorn/bubble-machine/wiki/first-feedback)
+- [Code Reviews](https://github.com/Kuckelkorn/bubble-machine/wiki/Code-Reviews)
+- [Design Reviews](https://github.com/Kuckelkorn/bubble-machine/wiki/Design-Reviews)
+- [Standup with Justus](https://github.com/Kuckelkorn/bubble-machine/wiki/Standups)
+- [Meetings with Yuri and Marcio](https://github.com/Kuckelkorn/bubble-machine/wiki/Client-Meetings)
+- [Meetings with UX Design students](https://github.com/Kuckelkorn/bubble-machine/wiki/UX-Meetings)
 
 [:hourglass_flowing_sand: Logbook](https://github.com/Kuckelkorn/bubble-machine/wiki/Logbook)
 
