@@ -65,10 +65,13 @@ Joeri updated the control buttons, the next step button was no replaced by a run
 
 In the next update of the prototype Nora added an onboarding to explain the application to users. The onboarding will be seen the first time you open the application and can be skipped by the user if the user wants too.
 
+### Step 1
 <img width="600" alt="Screenshot 2022-06-22 at 15 33 43" src="https://user-images.githubusercontent.com/74241562/175042321-721ffea7-d86d-42a5-8d53-5c4e3babfbce.png">
 
+### Step 2
 <img width="600" alt="Screenshot 2022-06-22 at 15 34 02" src="https://user-images.githubusercontent.com/74241562/175042403-967b93c8-ac6a-41fd-b0ab-16f6965b969c.png">
 
+### Step 3
 <img width="600" alt="Screenshot 2022-06-22 at 15 34 12" src="https://user-images.githubusercontent.com/74241562/175042425-31760359-e0dd-4b60-8730-1473ddb9668e.png">
 
 
