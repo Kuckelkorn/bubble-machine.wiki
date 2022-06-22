@@ -23,7 +23,7 @@ Remco
 >
 
 Tim
-> Upload his code to the team repo
+> The first week I looked at the API that was given to us and used that data to make a prototype. I have only used client side fetch to make a graph with circles and lines. This prototype only worked with a chrome-extensions (Moesid CORS) so this test was only a temporary solution. Uploaded code to the team repo
 >
 >
 >
