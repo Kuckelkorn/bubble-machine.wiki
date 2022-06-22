@@ -44,21 +44,21 @@ The end user of the product are journalists that are using the created modal for
 - User Acceptance Tests
 - Deployment of the Web API to the production environment
 
-
 ## The problem
 
 So the biggest problem is that we have Marcio's API, but it only runs on his local machine and has an awful user experience regarding the front-end. Together with students from the minor User Experience Design, it is up to us to recreate a front-end experience that is user-friendly and give meaning to the data visualization, which is now really hard to understand. 
 
 ## The solution
+
 This is the final interface of our assignment. Because the API changed last minute, we weren't able to fully incorporate all the features we had planned.
 
-![Overview](/docs/assets/initial.png)
+![Overview](/assets/final-overview.png)
 
 ### How does it work
 
 The first step is to make a session with the desired parameters. Which looks like this.
 
-![View with parameters](/docs/assets/parameters.png)
+![View with parameters](/assets/final-parameters.png)
 
 After that, you run the simulation. If everything is working accordingly, you'll see the persons moving.
 
@@ -66,7 +66,6 @@ After that, you run the simulation. If everything is working accordingly, you'll
 
 It is possible to hover over nodes to see the connected nodes. Which looks like this.
 
-![Node hover](/docs/assets/nodes.png)
+![Node hover](/assets/final-nodelinks.png)
 
 ## The code
-
