@@ -66,3 +66,4 @@ Then, regarding some graphs that were made that weren't displayed in the UX desi
 
 
 ### Tim
+This week I had a design review with Sanne. The feedback that I have gotten is that it is not logical for a new user what this project can do. Now I have to explain to people what it is that you're looking at without me explaining. Tips I have gotten are adding a legend to explain the items. The second graph I showed was also not simple to understand because you didn't know what the data mean on the X and Y asses without me explaining. The two graphs didn't als match with colours so that made people confused if they are connected.
