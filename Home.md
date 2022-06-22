@@ -13,8 +13,6 @@ Here you can find the full overview of our entire project
 - [Tech stack](https://github.com/Kuckelkorn/bubble-machine/wiki/techstack)
 - [Code agreements](https://github.com/Kuckelkorn/bubble-machine/wiki/agreements)
 
-[:mag: Testing](https://github.com/Kuckelkorn/bubble-machine/wiki/testing)
-
 [:hammer: Feedback](https://github.com/Kuckelkorn/bubble-machine/wiki/feedback)
 
 - [First feedback](https://github.com/Kuckelkorn/bubble-machine/wiki/first-feedback)
