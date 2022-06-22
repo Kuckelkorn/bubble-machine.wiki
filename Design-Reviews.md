@@ -25,6 +25,10 @@ See if you can visualize a filter-bubble as an actual bubble when it arises.
 
 ### Nora
 
+### Remco
+
+I missed this week's design review because I wasn't feeling too well. I asked my teammates about the feedback they received.
+
 ### Tim
 
 ## Week 3
