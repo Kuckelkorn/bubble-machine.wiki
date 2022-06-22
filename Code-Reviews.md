@@ -9,11 +9,13 @@ In the first code review there wasn't that much code to look at, _Joost_ give me
 You make good use of modules and don't repeat yourself. 
 Make agreements with your teammates on how to write code to maintain consistency.  
 
-Make a github Project board using the MoSCoW method. it will help you to oversee the tasks that are most important to do
+Make a GitHub Project board using the MoSCoW method. It will help you to oversee the tasks that are most important to do.
 
 ### Nora
 
 ### Remco
+
+The first code review I had was together with _Robert_. During the review, he gave the following feedback. Because we are a team consisting of  4 people, it is necessary to come up with a clear view of who is going to do what, what are each one's responsibilities. We already discussed some of it last week, however because we were still early in the experimentation phase it wasn't clear who was doing what. After that we looked at some of my written code, _Robert_ didn't have much to say about that. 
 
 ### Tim
 
@@ -21,16 +23,16 @@ Make a github Project board using the MoSCoW method. it will help you to oversee
 
 ### Joeri
 
-In the second round I had an code review with _Justus_:
+In the second round, I had a code review with _Justus_:
 
 - Try to import blocks of CSS instead of one big file.
 - Work with classes to avoid cascading conflicts.
-- Take a look at _Parcels_ or _postCSS_
+- Take a look at _Parcels_ or _PostCSS_
 
-To optimize clarity make an SVG path instead of circles for persons in the prototype.
-You can make the SVG images in Adobe Illustrator. When you've made the SVG images you can use _SVG OMG_ to compress the file and implement it in your D3 grapgh.
+To optimize clarity, make an SVG path instead of circles for persons in the prototype.
+You can make the SVG images in Adobe Illustrator. When you've made the SVG images, you can use _SVG OMG_ to compress the file and implement it in your D3 graph.
 
-Take a look at Gooey Bubble effects for your data visualisation
+Take a look at Gooey Bubble effects for your data visualization
 
 ### Nora
 
@@ -42,18 +44,18 @@ Take a look at Gooey Bubble effects for your data visualisation
 
 ### Joeri
 
-In the last round of the code reviews I had again a review with _Joost_:
+In the last round of the code reviews, I had again a review with _Joost_:
 
-"Build first optimize later"
+“Build first, optimize later”
 
-- Dont repeat yourself 
+- Don't repeat yourself 
 - Use Modules for a clean project
 - Use Issues for refactoring
 
 Joost showed us a new feature in CSS called Scroll Snap, maybe this will come in handy later.
 
 Make sure to refer to labels connected to issues in your design rational. 
-Write meaningful labels in your issues so you can filter it out later.
+Write meaningful labels in your issues, so you can filter it out later.
 
 You can add a folder UI for all the UI related script files to order your modules even further.
 
@@ -62,13 +64,15 @@ Write issues for ```higlight.js```:
 - The use of var instead of const/let
 - Don't use inline styling
 - Naming conventions in the entire file
-- cache URL in an variable
+- cache URL in a variable
 - Write functions at the bottom of the file for better consistency. (hoisting will lift them up)
 
-_Tim_ did write the file so let him fix the issues.
+_Tim_ did write the file, so I let him fix the issues.
 
 ### Nora
 
 ### Remco
+
+During the review with _Joost_, we looked at other people's code and the importance of having clear, documented code agreements. So when we had a look at my code there were some performance issues because out of simplicity I wrote some elaborate code which I could've written way easier, so I had to fix that. He liked that we were working with modules. Later on that day, _Joeri_ also had a code review with _Joost_ where he looked more closely at our code. 
 
 ### Tim
