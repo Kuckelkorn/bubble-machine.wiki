@@ -62,7 +62,7 @@ During the last design review, I had a meeting with _Vasillis_, during the meeti
 
 Regarding the parameters, he rightfully noted that the current display of parameters didn't do justice to the bubble-machine. What you would like to see is all the different parameters that you can play with. So in the current iteration it only showed one, and when you clicked on a different one it would hide the previous one. He gave some hints, one of them was to look at how Adobe uses all their different options and how they are displayed and when you play with them the immediate effect the user can see.
 
-Then, regarding some graphs that were made that weren't displayed in the UX design. Vasillis noted that you can make a small display graph, but it should never interfere with the main graph. 
+Then, regarding some graphs that were made that weren't displayed in the UX design. _Vasillis_ noted that you can make a small display graph, but it should never interfere with the main graph. 
 
 
 ### Tim
