@@ -63,11 +63,11 @@ Joeri updated the control buttons, the next step button was no replaced by a run
 
 ## Version 4.3
 
-In the next update of the prototype Nora added an onboarding to explain the application to users. The onboarding will be seen the first time you open the application and can be skipped by the user if they wishes to
+In the next update of the prototype Nora added an onboarding to explain the application to users. The onboarding will be seen the first time you open the application and can be skipped by the user if the user wants too.
 
 
 ## Final version
 
-Eventually we came with the final prototype which you can check following the linjk down below:
+Eventually we came with the final prototype which you can check following the link down below:
 
 http://bubble-machine.herokuapp.com/
