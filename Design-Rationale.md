@@ -52,13 +52,13 @@ So the biggest problem is that we have Marcio's API, but it only runs on his loc
 
 This is the final interface of our assignment. Because the API changed last minute, we weren't able to fully incorporate all the features we had planned.
 
-![Overview](/assets/final-overview.png)
+![Overview](assets/final-overview.png)
 
 ### How does it work
 
 The first step is to make a session with the desired parameters. Which looks like this.
 
-![View with parameters](/assets/final-parameters.png)
+![View with parameters](assets/final-parameters.png)
 
 After that, you run the simulation. If everything is working accordingly, you'll see the persons moving.
 
@@ -66,6 +66,6 @@ After that, you run the simulation. If everything is working accordingly, you'll
 
 It is possible to hover over nodes to see the connected nodes. Which looks like this.
 
-![Node hover](/assets/final-nodelinks.png)
+![Node hover](assets/final-nodelinks.png)
 
 ## The code
