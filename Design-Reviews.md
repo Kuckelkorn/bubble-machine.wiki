@@ -2,30 +2,28 @@
 
 ## Week 2
 
-### Joeri
+### Joeri & Remco
 
-In the second week I had a design review with _Sanne_.
+In the second week because of a planning issue we both had a design review with _Sanne_ at the same time. We showed the designs of the UX students and some first graphs we made during the first week. 
 
-Hiding content is a good idea but show the content that is important. Think of the buttons for:
+Hiding content is a good idea, but show the content that is important. Think of the buttons for:
 - _play/pause_
 - _next step_
 - _parameters_,
 
 These are so important that they can remain in the picture.
 
-Hide the elements with a transition so that it becomes clearer to the user that there is content on the screen. The challenge here is that you have to ensure that the content does not blink but remains hidden until the mouse is actually moved.
+Hide the elements with a transition so that it becomes clearer to the user that there is content on the screen. The challenge here is that you have to ensure that the content does not blink, but remains hidden until the mouse is actually moved.
 
 A zero state with explanation is useful, see how you can add this.
 
-Spend more time on the actual visualization of the data, this is the most important part of the assignment so that is where the focus should be the most.
+Spend more time on the actual visualization of the data, this is the most important part of the assignment, so that is where the focus should be the most.
 
 See if you can visualize a filter-bubble as an actual bubble when it arises.
 
 “Dingen als menuutjes, lekker boeiend, dat is niet waar jullie opdracht over gaat”
 
 ### Nora
-
-### Remco
 
 ### Tim
 
@@ -39,12 +37,10 @@ The slide-out menu is not a pleasant UX experience, then there is little content
 
 It might be a good idea to cluster the different parameters by species. Get inspiration from tooling programs such as Adobe.
 
-For the data visualization I would recommend that you look into the Data Visualization books. you can find this on the 3rd floor of the TTH or you can ask _Jan Jaap_ or _Maaike_.
+For the data visualization, I would recommend that you look into the Data Visualization books. You can find this on the 3rd floor of the TTH, or you can ask _Jan Jaap_ or _Maaike_.
 
 
 ### Nora
-
-### Remco
 
 ### Tim
 
@@ -57,5 +53,12 @@ I've missed the third Design review because of a wedding. I made an agreement wi
 ### Nora
 
 ### Remco
+
+During the last design review, I had a meeting with _Vasillis_, during the meeting I showed him the latest design, not knowing that later in the day the UX-students would show up with a revamped design. I had some questions regarding how to display the parameters and some design solutions for information that wasn't displayed in the UX-students designs. 
+
+Regarding the parameters, he rightfully noted that the current display of parameters didn't do justice to the bubble-machine. What you would like to see is all the different parameters that you can play with. So in the current iteration it only showed one, and when you clicked on a different one it would hide the previous one. He gave some hints, one of them was to look at how Adobe uses all their different options and how they are displayed and when you play with them the immediate effect the user can see.
+
+Then, regarding some graphs that were made that weren't displayed in the UX design. Vasillis noted that you can make a small display graph, but it should never interfere with the main graph. 
+
 
 ### Tim
