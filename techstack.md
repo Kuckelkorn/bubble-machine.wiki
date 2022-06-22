@@ -1,7 +1,8 @@
 # Used tech
 
-- [NodeJS](node)
+- NodeJS
 - [Vanilla JS](javascript)
 - [D3-Library](D3)
-- [EJS](ejs)
+- EJS
 - [Marcio's API](Marcio's-API)
+- WebSockets
