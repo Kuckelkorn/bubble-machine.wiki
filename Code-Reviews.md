@@ -36,8 +36,6 @@ Take a look at Gooey Bubble effects for your data visualization
 
 ### Nora
 
-### Remco
-
 ### Tim
 
 ## Week 4
