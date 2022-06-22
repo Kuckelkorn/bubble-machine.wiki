@@ -36,6 +36,11 @@ Take a look at Gooey Bubble effects for your data visualization
 
 ### Nora
 
+### Remco
+
+I missed this week's design review because I wasn't feeling too well. I asked my teammates about the feedback they received.
+
+
 ### Tim
 
 ## Week 4
