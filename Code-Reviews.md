@@ -17,6 +17,7 @@ Make a GitHub Project board using the MoSCoW method. It will help you to oversee
 The first code review we had was together with _Robert_. During the review, he gave the following feedback. Because we are a team consisting of  4 people, it is necessary to come up with a clear view of who is going to do what, what are each one's responsibilities. We already discussed some of it last week, however because we were still early in the experimentation phase it wasn't clear who was doing what. After that we looked at some of my written code, _Robert_ didn't have much to say about that. 
 
 ### Tim
+This week I got feedback from Justus about my code. I told him that I was working with D3 and showed the graph I had made. He gave me a short presentation on how D3 works and this helped me more to understand the code. The graph I showed whas buggy and he told me that I had to fix that and make the lines more understandable in what they mean.
 
 ## Week 3
 
@@ -42,6 +43,7 @@ I missed this week's design review because I wasn't feeling too well. I asked my
 
 
 ### Tim
+This week I had a design review with Koop. I was a little bit late because my train got delayed. The feedback I got was the graph is not self explaining and you don't know what the items are.
 
 ## Week 4
 
