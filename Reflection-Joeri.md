@@ -61,12 +61,32 @@ CSS To The Rescue has made me realize how good it can be to experiment, and how 
 
 ### Progressive Web Apps
 
+I have not applied many techniques from the Progressive Web Apps (PWA) course. This is because we could assume that our user uses the application from home and has a good internet connection.
 
+What I did use from PWA is the refactoring of code. I've rewritten a lot of "spaghetti code" in modules during this project.
+Because of this I immediately experienced how important it is to work in modules, given the size of the project. The code became more maintainable and readable in this way.
+
+In order to maintain a high performance D3 was used, this performance could have been higher by applying a ```service worker``` that would apply the "caching first" strategy of pre-rendering pages.
+
+In retrospect I would have liked to look more at this technique because you can improve the performance of your application in a relatively simple way, despite that the performance is still high.
 
 ### Browser Technologies
 
+The techniques from Browser Technologies were not applicable in our case. We could assume that the application is used by experts who work on a desktop with a good internet connection and Javascript. In addition, our application would also not be able to work without JavaScript due to the use of the D3 library.
+
 ### Human Centered Design
+
+Because we could assume that our user is an expert who works from a desktop at home with a good internet connection, we were able to make a reasonable exclusive design. The user understands the matter in the application. I should have looked more at the accessibility within the application instead of adopting the attitude: "a blind person won't use data visualization anyway". I could have thought more about how the application could be more accessible to a wider audience. I did take a good look at our target group and focused the app on it, as learned at Human Centered Design.
 
 ### Real Time Web
 
+During the Master's thesis I worked with Websockets, what I found interesting was that I applied the socket connection in a different way than I had learned with Real Time Web. At Real Time Web I learned to set up a connection between the client and the Express Server and to send data between them. For this project, the socket connection was made between the client and an external server. As soon as a request was made to the REST API, information about the changes in the app was sent from the server to the client via the socket connection.
 
+I could not have thought of using sockets in this way. By dealing with websockets in this way I got a better idea of ​​what you can do with the websockets instead of building chat applications. Despite the fact that the websockets are not in the final prototype, I was able to apply my knowledge about this and eventually learn more from it.
+
+So as I said I look back on this project with great pride,
+Thanks to a pleasant cooperation, we have been able to achieve a lot. I experienced the leading role that I assumed to myself as pleasant because in this way I could maintain control and ensure that everyone could express their opinion. I also had the freedom to experiment and learn new techniques. Finally, I was able to apply a lot from the previous courses and learn even more about the subjects from those courses.
+
+In the future I want to take into account that experimenting is good, but that you also have to remain concrete so that you do not get lost in experiments. It is also important to give your own opinion in a project and I should have given my opinion to the client more in this. The most valuable lesson for me was not to immediately take three steps, but to read documentation first and take small steps forward from there.
+
+The final prototype works and meets the expectations of the clients, on the team canvas it was described that the main goal was to make the client happy, i'm glad to say that me and my team did make that happen!
