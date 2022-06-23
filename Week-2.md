@@ -25,7 +25,7 @@ On Friday we briefly talked to Justus about the state of the project. Earlier th
 
 Articles and recources on d3 and sessions
 
-**Completed**
+### Completed
 - [x] Deployment
 - [x] Data visualised in network graph
 - [x] Multiple sessions
