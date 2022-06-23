@@ -62,6 +62,7 @@ For the data visualization, I would recommend that you look into the Data Visual
 I've missed the third Design review because of a wedding. I made an agreement with Justus about this issue.
 
 ### Nora
+The final design review was with Vasillis. I had questions about the onboarding screens 
 
 ### Remco
 
