@@ -24,6 +24,8 @@
 - [Week 4](https://github.com/Kuckelkorn/bubble-machine/wiki/Week-4)
 - [Week 5](https://github.com/Kuckelkorn/bubble-machine/wiki/Week-5)
 
+[📖  Product biography](https://github.com/Kuckelkorn/bubble-machine/wiki/Product-Biography)
+
 [:school_satchel: Reflection](https://github.com/Kuckelkorn/bubble-machine/wiki/reflection)
 
 - [Joeri](https://github.com/Kuckelkorn/bubble-machine/wiki/reflection-joeri)
