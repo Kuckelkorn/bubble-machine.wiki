@@ -1,5 +1,7 @@
 Detailed description of what work was done in this week
 
+This is the last week we have worked on the website and fixed the last bugs. We added small features like darkmode and step counter and added onboarding. Most of us started with the documentation and we have divided the documentation in sections. The last part of the puzzle was added to the website was the onboarding to complete this project. We have shown the project to Yuri and Marcio. The feedback from both were positive and liked the result we have made.
+
 [Last week](week-4)
 
 
