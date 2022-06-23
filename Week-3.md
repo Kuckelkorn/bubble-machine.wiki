@@ -18,7 +18,7 @@ This week we changed all code from svg javascript to D3. The graph now works wit
 [Next week](week-4)
 
 Joeri
-> This week I've started experimenting with D3 and made multiple graph designs. These graph types included:
+> This week I've started experimenting with D3 and made multiple graph designs. After a session with Justus who explained the basics of D3 to me i was able to understand the working of this library. The types of graphs that i made this week included:
 > - scatterplot
 > - force directed graph
 > - heat-map
