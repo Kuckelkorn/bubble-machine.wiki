@@ -18,7 +18,12 @@ This week we changed all code from svg javascript to D3. The graph now works wit
 [Next week](week-4)
 
 Joeri
-> x
+> This week I've started experimenting with D3 and made multiple graph designs. These graph types included:
+- scatterplot
+- force directed graph
+- heat-map
+- vonoroi
+After this week i gained a lot of new skills with D3
 
 Nora
 > I started on understanding d3.js. In the third week I wanted to learn about D3.js. My goal was to make something that resembled a heat map graph. I made my own d3 experiment folder and used my own code to fetch the API, by this point Remco had figured out how to render the users and items in d3 himself but I wanted to learn how to do this myself. I also continued on the styling and incorporating the design from the UX minor students.
