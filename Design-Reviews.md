@@ -25,6 +25,7 @@ See if you can visualize a filter-bubble as an actual bubble when it arises.
 
 ### Nora
 
+
 ### Remco
 
 I missed this week's design review because I wasn't feeling too well. I asked my teammates about the feedback they received.
@@ -45,6 +46,9 @@ For the data visualization, I would recommend that you look into the Data Visual
 
 
 ### Nora
+- onboarding terwijl je bezig bent met de API ipv van onboarding?
+- Uitleggen hoe het model werkt doormiddel van doen, niet in een keer
+- Is er een doel of einde? zorg dat je 1 persoon kan “volgen” (jezelf kunnen zien) en vervolgens die persoon kan zien als ze dieper in de bubbel komen
 
 ### Tim
 
