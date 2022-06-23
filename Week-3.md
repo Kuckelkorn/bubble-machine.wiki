@@ -2,6 +2,15 @@ Detailed description of what work was done in this week
 
 This week we changed all code from svg javascript to D3. The graph now works with an autoplay function with a couple of little bugs. You can now see the social bubbles being created. We have implemented the new design from the UX team on the development branch and sent this to the UX team.
 
+### Completed
+- [x] Downloading an SVG of the graph
+- [x] Making modules
+- [x] Hidden menu
+- [x] Pause autoplay
+- [x] Distance between friends graph
+- [x] Heatmap graph with d3
+
+
 [Last week](week-2)
 
 [Next week](week-4)
