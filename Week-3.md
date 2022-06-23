@@ -9,6 +9,8 @@ This week we changed all code from svg javascript to D3. The graph now works wit
 - [x] Pause autoplay
 - [x] Distance between friends graph
 - [x] Heatmap graph with d3
+- [x] change styling to UX students
+
 
 
 [Last week](week-2)
