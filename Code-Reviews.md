@@ -14,7 +14,7 @@ Make a GitHub Project board using the MoSCoW method. It will help you to oversee
 
 ### Remco and Nora
 
-The first code review I had was together with _Robert_. During the review, he gave the following feedback. Because we are a team consisting of  4 people, it is necessary to come up with a clear view of who is going to do what, what are each one's responsibilities. We already discussed some of it last week, however because we were still early in the experimentation phase it wasn't clear who was doing what. After that we looked at some of my written code, _Robert_ didn't have much to say about that. 
+The first code review we had was together with _Robert_. During the review, he gave the following feedback. Because we are a team consisting of  4 people, it is necessary to come up with a clear view of who is going to do what, what are each one's responsibilities. We already discussed some of it last week, however because we were still early in the experimentation phase it wasn't clear who was doing what. After that we looked at some of my written code, _Robert_ didn't have much to say about that. 
 
 ### Tim
 
@@ -34,6 +34,7 @@ You can make the SVG images in Adobe Illustrator. When you've made the SVG image
 Take a look at Gooey Bubble effects for your data visualization
 
 ### Nora
+The second code review was with Robert. I was in the middle of experimenting with d3.js and had some questions about 
 
 ### Remco
 
@@ -72,6 +73,7 @@ Write issues for ```higlight.js```:
 _Tim_ did write the file, so I let him fix the issues.
 
 ### Nora
+The last code review was with Justus. I was working on changing the onboarding to fit the design the UX students provided so I did not have any questions regarding the code. We talked about d3 and the kind of experiments I did. He was that we chose touse the network graph instead of a heatmap we were planning on making as well. I explained that I had tried to create a color overlay effect with SVG filters and that I could not get it to look how I wanted. He told me making different colors for all densities in the areas is pretty hard and I might try to do it using opacity of the SVG elements.
 
 ### Remco
 
