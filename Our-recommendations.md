@@ -21,5 +21,3 @@ Things we didn't have enough time for:
 - The last item that is not fully working is the SVG you download not working offline. The fix here is adding the css inside of the SVG.
 
 We hope this helps you in the next versions of the bubble machine.
-
-## Recommendations for 
