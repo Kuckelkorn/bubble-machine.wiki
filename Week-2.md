@@ -25,6 +25,13 @@ On Friday we briefly talked to Justus about the state of the project. Earlier th
 
 Articles and recources on d3 and sessions
 
+**Completed**
+- [x] Deployment
+- [x] Data visualised in network graph
+- [x] Multiple sessions
+- [x] Automatic (real-time) steps 
+- [x] Reset and next step 
+
 [Last week](week-1)
 
 [Next week](week-3)
