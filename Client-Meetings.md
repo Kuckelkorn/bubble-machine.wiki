@@ -25,4 +25,4 @@ In this week we also spoke to Marcio because we had some questions about how to 
 Yuri gave a presentation about the basics of data visualisation and how to build a visualisation that was understandable. We talked about different graphs and how the data is represented. He also explained to us how data visualisation works psychologically and how Gestalt principles come into play.
 
 ## Week 5
-In week 5 we presented our final project to Yuri and Marcio on thursday morning.
+In week 5 we presented our final project to Yuri and Marcio on thursday morning. Everyone came together at 9 in the morning for our small presentation. I showed the onboarding for the website and Joeri and Remco presented all the features in the application. The feedback was very positive, they were happy with the end result. Marcio told us he really appreciated that we continously asked questions and presented additons to the API and bug fixes. They told us their plans for further iterations in the project.
