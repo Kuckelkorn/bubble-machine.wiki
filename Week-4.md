@@ -16,10 +16,8 @@ At the end of the week we got a new design from the UX team and it was very simp
 [Next week](week-5)
 
 Joeri
-> I've used this week to realize the functions to create and delete sessions. i've also refactored code and made it possible that when you >opened a session tab you get the correct simulation on your screen.
->
->
->
+> I've used this week to realize the functions to create and delete sessions. I've also refactored the ```highlight.js``` script and made it possible that when you opened a session tab you get the correct simulation on your screen. I achieved this by using hash routers for each session. in this way you remained on the same page but i was able to get the correct data in each function.
+
 
 Nora
 > I worked more on the heat map graph. I realised at this point that a traditional heat map was just not achievable for me in the time that we had left. There were also a lot of other jobs to be done. I finished my experiment by making a heat map with SVG filters and blend modes. After this I started on onboarding, I really underestimated this project. I wanted to get it done quickly because I had already spent a considerable amount of time on the styling and wanted to learn more tech-related things. It did not go like that. I spent a very long time being able to click a next "page" that was an article in a section with one button. I eventually added a class on click to the next article by setting a variable with a number and updating that in the `nth-of-type()` selector so the class would move down every click.
