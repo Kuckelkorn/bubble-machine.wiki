@@ -16,7 +16,7 @@ At the end of the week we got a new design from the UX team and it was very simp
 [Next week](week-5)
 
 Joeri
-> x
+> I've used this week to realize the functions to create and delete sessions. i've also refactored code and made it possible that when you >opened a session tab you get the correct simulation on your screen.
 >
 >
 >
