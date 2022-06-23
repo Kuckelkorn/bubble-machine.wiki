@@ -31,6 +31,8 @@ Here you can find the full overview of our entire project
 
 [📖  Product biography](https://github.com/Kuckelkorn/bubble-machine/wiki/Product-Biography)
 
+[ Recommendations](https://github.com/Kuckelkorn/bubble-machine/wiki/Our-recommendations)
+
 [:school_satchel: Reflection](https://github.com/Kuckelkorn/bubble-machine/wiki/reflection)
 
 - [Joeri](https://github.com/Kuckelkorn/bubble-machine/wiki/reflection-joeri)
