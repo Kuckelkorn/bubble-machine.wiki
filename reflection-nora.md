@@ -1,20 +1,20 @@
 # Reflection Nora
 
-### Week 1
-- Research on the API
-- Code agreements
-- Getting grip on the API and experiments
+## The team
+I was very happy with the collaboration in our team. We were all motivated to do well in this project. Everyone was invested in each others work and they were always available for help or questions. We made clear agreements on code style and git flow but also when and how we were going to work together. We agreed that we were going to work on the project Monday Trough Friday from 09:30 until you wanted to leave. This way we could see each other and hold each other accountable when being there. This worked really well for us. If someone was not able to make it or was late the would tell the group via WhatsApp so we know what we could expect. 
 
-### Week 2
-- d3 graph
+I feel like everyone showed the same amount of effort in the project. While some people were really good on the tech side others made up for that by taking the lead on project management or writing documentation. By using GitHub projects we were able to see each others projects and intervene when something was not working out for someone. 
 
-### Week 3
-- d3 graph
-- Styling
+## The collaboration with the developer and product owner
+The collaboration with Marcio worked really well. He was open to additions to his API via teams. He was also available to speak with us about problems, bugs or questions about the API which I really appreciated. He told us he appreciated the feedback on his API from us and that we seemed involved in the project and asked him questions.
 
+The collaboration with Yuri, the project owner also went well, I think. From the start he was positive about the project and the work we were doing. He had ideas about how we might approach this project and make a data visualisation. He was open to meet about updates and we met along with the UX students a few times.
 
-### Week 4
-- Onboarding
+## The collaboration with the UX design students
+Our collaboration with the UX started off very positive. We seemed motivated about this project and had a lot of ideas. The first week they showed an idea for layout which we incorporated. From that point on the communication was spotty. We did not really know what the other group was working on. Their project was individual so they had three design every week. They chose one to show to us for us to make. From the start I told them I wanted them to think with us to design new parameters that are usable and understandable for the user, and step away from sliders. I also wanted help with the data visualisation and what kind of visualisation worked for this kind of data. They started on that in week one and then never continued. They did some research about other projects and presented a few ideas in week 1. After that they only presented new designs for the application to us. To be honest, I did not think this was the main focus of the project, I do not really care which combination of colors is used as long as the correct patterns and hierarchy is followed. 
 
+They also did not inform us about the amount of iterations they were going to make, which meant that I spent a considerable amount of time on CSS that was all going to scrapped. The designs were sometimes not finished, did not have states for click or hover. They added features that we built and were later scrapped. I understand that iteration is a part of the project but it was difficult if they proposed something that we then made only for them to remove without even looking at it. 
 
-### Week 5
+I think part of the issue was that they did not understand the data or the model. They had a lot of questions about how the model behaves and what kind of data is in it. They could have asked Marcio to give a short presentation explaining it to them, like he did with us. I feel like Marcio was open to questions but they did not take advantage of it. 
+
+Lastly another thing the application had to do was clear up the parameters and redesign them. Some parameters were not fit for sliders since the number represented was too big and a slider would not be specific enough. They also did not do this. They changed position and harmonica menu a few times but kept the parameters in sliders. 
