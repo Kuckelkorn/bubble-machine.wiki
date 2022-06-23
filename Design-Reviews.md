@@ -37,6 +37,7 @@ Feedback UX review week 2
 I missed this week's design review because I wasn't feeling too well. I asked my teammates about the feedback they received.
 
 ### Tim
+This week I had the first code review with Robert. I showed the prototype I had made and found the result nice. How I explained the project was not so smooth. He said that I could improve on that. The reason I could not explain it so well in the first week whas because I didn't understand the project and the data  it showed.
 
 ## Week 3
 
@@ -60,6 +61,8 @@ Design review week 3
 
 
 ### Tim
+This week I showed the prototype I built from the data of the API. The feedback here whas to explain the project better next time. I als showed a design I had made with bubbles stacked on top of each other. He found the different layers interesting and suggested using blend mode to blend the layers better instead of opacity.
+
 
 ## Week 4
 
