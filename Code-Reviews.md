@@ -34,7 +34,7 @@ You can make the SVG images in Adobe Illustrator. When you've made the SVG image
 Take a look at Gooey Bubble effects for your data visualization
 
 ### Nora
-The second code review was with Robert. I was in the middle of experimenting with d3.js and had some questions about 
+The second code review was with Robert. As a group we talked about the tech stack and why you would choose certain things. I showed the prototype we were working on, which did not work in my branch at that point. I also wanted some feedback on the heat map graph and how I can make it look more like a real heat map. The feedback was to try SVG filters.
 
 ### Remco
 
