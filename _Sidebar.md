@@ -1,5 +1,3 @@
-[✏️ Design Rationale](https://github.com/Kuckelkorn/bubble-machine/wiki/Design-Rationale)
-
 [:star2: The Project](https://github.com/Kuckelkorn/bubble-machine/wiki/Project)
 
 - [Debriefing](https://github.com/Kuckelkorn/bubble-machine/wiki/Debriefing)
