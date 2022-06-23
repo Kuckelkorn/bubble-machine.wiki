@@ -11,7 +11,7 @@ Joeri
 >
 
 Nora
-> Explore the API further and rewrite code to serverside
+> Explore the API further and rewrite code to server side. I started by trying to fetch the API on my own. This was done by the other already but I wanted to get a grip on the data to be able to use it. When that worked I started on setting up a folder structure in the repository. I made sure to add all necessary dependencies, folders and files, package.json, rendered the pages in EJS and divided the HTML in views and partials, added .env files and a gitIgnore file.
 >
 >
 >
