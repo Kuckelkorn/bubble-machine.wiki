@@ -10,10 +10,8 @@ Joeri
 > 
 
 Nora
-> x
-> 
->
->
+> On Thursday the UX students showed us their final iteration for the styling. Everything had changed so there was a lot of work to do on the onboarding. I finished the functionality last friday and went on to make some animations on click of the elements that had to be explained. I then changed the styling around and added my own introductory texts so it would be understandable. On Wednesday Joeri and I finished rerouting the application to the onboarding route when you enter the website. I made a button that lets you skip the onboarding and spent the rest of my time on documentation.
+
 
 Remco
 > On monday I started working on the new design of the UX students which was finished after a day of work. After that I went further on the documentation of this project. 
