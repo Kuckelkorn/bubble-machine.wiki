@@ -37,10 +37,8 @@ Articles and recources on d3 and sessions
 [Next week](week-3)
 
 Joeri
-> Start on incorporating websockets 
->
->
->
+> Start on incorporating websockets. Because Marcio didn't had the socket connection ready i couldn't work further on this. the rest of the week i've worked on the extendable menu and functions connected to these buttons.
+
 
 Nora
 > Start styling the website and start on making usable parameters. I started by doing the general styling of the application. After this I made a slide out harmonica with Javascript. After this I started on saving steps in local storage to take a step back in the application. After a lot of trying I realised that this was not the way to do it. There's a lot of data that needs to be saved and local storage does not have the amount storage to save multiple steps. Other options would be saving in cache with a service worker or using a database.
