@@ -26,6 +26,8 @@
 
 [📖  Product biography](https://github.com/Kuckelkorn/bubble-machine/wiki/Product-Biography)
 
+[ Recommendations](https://github.com/Kuckelkorn/bubble-machine/wiki/Our-recommendations)
+
 [:school_satchel: Reflection](https://github.com/Kuckelkorn/bubble-machine/wiki/reflection)
 
 - [Joeri](https://github.com/Kuckelkorn/bubble-machine/wiki/reflection-joeri)
