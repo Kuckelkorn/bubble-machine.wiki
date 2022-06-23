@@ -11,10 +11,7 @@ Joeri
 >
 
 Nora
-> x
->
->
->
+> I worked more on the heat map graph. I realised at this point that a traditional heat map was just not achievable for me in the time that we had left. There were also a lot of other jobs to be done. I finished my experiment by making a heat map with SVG filters and blend modes. After this I started on onboarding, I really underestimated this project. I wanted to get it done quickly because I had already spent a considerable amount of time on the styling and wanted to learn more tech-related things. It did not go like that. I spent a very long time being able to click a next "page" that was a article in a section with one button
 
 Remco
 > This week I took it upon me to further start working on the styling of the page. After the meeting last week with the UX students, we sat together this monday to discuss which direction we want to take the deisng. The design was pretty similiar to last week so I focused on the parameters and how they were going to look in the final design. During design reviews last week and this week, the advice was to start looking at how adobe crams all there options and variables in an accordion design. On thursday the UX students stopped by to show us their new design which was a very simplified version of their earlier iterations.
