@@ -25,9 +25,12 @@ See if you can visualize a filter-bubble as an actual bubble when it arises.
 
 ### Nora
 Feedback UX review week 2
-* Wat voor voordeel heeft het maken van code?
-* Verschillende datavisualisaties maken op basis van dezelfde data, om het doel van de visualisatie duidelijker over te krijgen
-
+* What is the goal of using of using code in this case? What does it add to the application? Why not make the protype in Adobe Xd?
+* Make different data visualisation based on the same dat, this way you can show different patterns in the dataset and highlight them.
+* The simulation is vague at this point because you can not "see" yourself in it. We could work on highlighting a specific user in the simulation to see its links between other users and documents.
+* Start onboarding when you work on the Simulation instead of before - none one is going to read it
+* Explain the model by letting the user do something
+* Is there a clear goal or end to the simulation? When is the simulation done?
 
 ### Remco
 
@@ -49,9 +52,12 @@ For the data visualization, I would recommend that you look into the Data Visual
 
 
 ### Nora
-- onboarding terwijl je bezig bent met de API ipv van onboarding?
-- Uitleggen hoe het model werkt doormiddel van doen, niet in een keer
-- Is er een doel of einde? zorg dat je 1 persoon kan “volgen” (jezelf kunnen zien) en vervolgens die persoon kan zien als ze dieper in de bubbel komen
+
+Design review week 3
+- This will create a good base to explain onboarding. 
+- Is the visualisation clear to the user? 
+- Do they know what is going on? What is the goal of the simulation?
+
 
 ### Tim
 
@@ -62,7 +68,7 @@ For the data visualization, I would recommend that you look into the Data Visual
 I've missed the third Design review because of a wedding. I made an agreement with Justus about this issue.
 
 ### Nora
-The final design review was with Vasillis. I had questions about the onboarding screens 
+The final design review was with Vasillis. I had questions about the onboarding screens, how do I make sure people understand what is going on? From the design I got sent by the UX students it did not seem very clear to me what was going on, or that other would understand and read it. The onboarding had large amounts of text that was dense with information and terms. I got the advice to test the onboarding with the target group, ask around at the HVA if you can explain the application to people and see if they understand. this is the base for writing a good explaination of the model.
 
 ### Remco
 
