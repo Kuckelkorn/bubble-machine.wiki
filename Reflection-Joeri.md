@@ -84,6 +84,7 @@ During the Master's thesis I worked with Websockets, what I found interesting wa
 
 I could not have thought of using sockets in this way. By dealing with websockets in this way I got a better idea of ​​what you can do with the websockets instead of building chat applications. Despite the fact that the websockets are not in the final prototype, I was able to apply my knowledge about this and eventually learn more from it.
 
+---
 So as I said I look back on this project with great pride,
 Thanks to a pleasant cooperation, we have been able to achieve a lot. I experienced the leading role that I assumed to myself as pleasant because in this way I could maintain control and ensure that everyone could express their opinion. I also had the freedom to experiment and learn new techniques. Finally, I was able to apply a lot from the previous courses and learn even more about the subjects from those courses.
 
