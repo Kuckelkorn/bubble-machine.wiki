@@ -24,6 +24,9 @@ See if you can visualize a filter-bubble as an actual bubble when it arises.
 “Dingen als menuutjes, lekker boeiend, dat is niet waar jullie opdracht over gaat”
 
 ### Nora
+Feedback UX review week 2
+* Wat voor voordeel heeft het maken van code?
+* Verschillende datavisualisaties maken op basis van dezelfde data, om het doel van de visualisatie duidelijker over te krijgen
 
 
 ### Remco
