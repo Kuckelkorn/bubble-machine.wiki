@@ -25,10 +25,7 @@ This is the last week we have worked on the website and fixed the last bugs. We 
 
 
 Joeri
-> x
-> 
-> 
-> 
+> In the last week i've tried to implement the websocket connection, i've struggled a full day with this and came to conclusion that there would be no time enough to succesfull create this functionality. After that i focused on the redesign of the prototype in a version that we were happy with. At last I worked on the remaining bugs in the application so no errors would show up when using a simulation.
 
 Nora
 > On Thursday the UX students showed us their final iteration for the styling. Everything had changed so there was a lot of work to do on the onboarding. I finished the functionality last friday and went on to make some animations on click of the elements that had to be explained. I then changed the styling around and added my own introductory texts so it would be understandable. On Wednesday Joeri and I finished rerouting the application to the onboarding route when you enter the website. I made a button that lets you skip the onboarding and spent the rest of my time on documentation.
