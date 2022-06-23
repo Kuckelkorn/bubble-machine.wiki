@@ -1,5 +1,7 @@
 Detailed description of what work was done in this week
 
+This week we changed all code from svg javascript to D3. The graph now works with an autoplay function with a couple of little bugs. You can now see the social bubbles being created. We have implemented the new design from the UX team on the development branch and sent this to the UX team.
+
 [Last week](week-2)
 
 [Next week](week-4)
