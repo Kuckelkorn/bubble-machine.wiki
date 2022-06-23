@@ -2,4 +2,4 @@
 
 [Nora]()
 
-[Remco]()
+[Remco](https://kuckelkorn.gitbook.io/filter-bubble-machine-product-biografie/)
