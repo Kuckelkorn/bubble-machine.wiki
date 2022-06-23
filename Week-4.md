@@ -1,5 +1,9 @@
 Detailed description of what work was done in this week
 
+This week we completed all Must haves from the issues and started to add the extra stuff. A Lot of time is spent styling the website so we can present this like a completed prototype.
+At the end of the week we got a new design from the UX team and it was very simplistic and we chose to make a separate design that still showed some features we worked on in previous weeks. 
+
+
 [Last week](week-3)
 
 [Next week](week-5)
