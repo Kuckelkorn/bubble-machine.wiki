@@ -6,6 +6,7 @@ On Wednesday, we had a meeting/brainstorm with students from the minor UX design
 - [x] Fetch API data
 - [x] First prototypes
 - [x] Convert code to ES6
+- [x] Add server side code
 
 
 [Next week](week-2)
