@@ -12,7 +12,7 @@ Looking back on the past five weeks of hard work, to achieve our goal, a sense o
 
 ## Collaboration
 
-Not often have I experienced a more pleasant collaboration than with this project. From day 1 there was a familiar atmosphere where everyone could freely express their wishes. By immediately making agreements with each other about how we would proceed, we prevented unequal distributions later in the project or that I or other team members were left out.
+Not often have I experienced a more pleasant collaboration than with this project. From day one there was a familiar atmosphere where everyone could freely express their wishes. By immediately making agreements with each other about how we would proceed, we prevented unequal distributions later in the project or that I or other team members were left out.
 
 In the past five weeks we have had no problems with each other. Looking at my own contribution to the collaboration in this project, I dare to say that I have often taken the lead. The moments when I took the lead were during group meetings, I carefully took into account that there was room for everyone to come up with ideas and that everyone felt heard.
 
@@ -20,3 +20,8 @@ What I would do differently next time is contribute more to maintaining issues a
 
 ### Collaboration with the client
 
+In addition to the collaboration with my team members, I also look back positively on the collaboration with the clients: _Yuri Westplat_ and _Marcio Fuckner_. We had weekly sessions with the clients to discuss progress. this often provided useful feedback and gave us the opportunity to ask questions.
+
+What I have done well in the collaboration with the client is daring to ask questions. When something didn't work with the API, if I didn't understand something or if I wanted to see a new function in the API, I didn't hesitate to write a message to Marcio on _Teams_. Marcio usually responded quickly to messages, which helped me further. He also indicating that my input was helpful for him because it gave him insight in bugs and new functions in and for the API which he otherwise could have overlooked.
+
+What I could have done better in the collaboration is prepare myself more before a meetings with the clients so that I could have asked more specific questions. Now it often happened that after the meeting I had questions that I could have asked in the meeting. I also could have given my opinion more about my vision of the project, I have been very compliant with the vision of the clients, while a critical attitude could have resulted in new ideas. For the next time I want to take into account that, just like asking questions, I should not be shy about giving my opinion about a project.
